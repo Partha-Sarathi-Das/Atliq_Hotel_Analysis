@@ -126,11 +126,57 @@
   "paper": {
     "start_date": "2026-11-10",
     "capital": 12500,
-    "cash": 12500,
+    "cash": 301.21,
     "peak_equity": 12500,
-    "holdings": [],
-    "next_signal_date": "2026-11-30",
-    "next_action_date": "2026-12-01",
+    "holdings": [
+      {
+        "symbol": "KALYANKJIL",
+        "qty": 3,
+        "entry_date": "2026-12-01",
+        "entry_price": 665.16,
+        "buy_charges": 2.37,
+        "cost": 1997.86,
+        "close_2026_12_01": 703.95
+      },
+      {
+        "symbol": "LAURUSLABS",
+        "qty": 1,
+        "entry_date": "2026-12-01",
+        "entry_price": 2602.5,
+        "buy_charges": 3.09,
+        "cost": 2605.59,
+        "close_2026_12_01": 2519.3
+      },
+      {
+        "symbol": "PAYTM",
+        "qty": 1,
+        "entry_date": "2026-12-01",
+        "entry_price": 1816.71,
+        "buy_charges": 2.16,
+        "cost": 1818.87,
+        "close_2026_12_01": 1816.0
+      },
+      {
+        "symbol": "COFORGE",
+        "qty": 1,
+        "entry_date": "2026-12-01",
+        "entry_price": 2072.17,
+        "buy_charges": 2.46,
+        "cost": 2074.63,
+        "close_2026_12_01": 2082.0
+      },
+      {
+        "symbol": "LENSKART",
+        "qty": 5,
+        "entry_date": "2026-12-01",
+        "entry_price": 739.49,
+        "buy_charges": 4.39,
+        "cost": 3701.83,
+        "close_2026_12_01": 728.5
+      }
+    ],
+    "next_signal_date": "2026-12-31",
+    "next_action_date": "2027-01-01",
     "log": [
       {
         "signal_date": "2026-10-30",
@@ -147,9 +193,48 @@
         "nifty_close": 26150.6,
         "nifty_sma200": 24005.2,
         "action": "Filter on. Buy 5 at the 1 Dec open: KALYANKJIL x3, LAURUSLABS x1, PAYTM x1, COFORGE x1, LENSKART x5. Cash after about Rs 301.21.",
-        "fills_recorded": false,
-        "signal_file": "trading/paper/signal_2026-11-30.json"
+        "fills_recorded": true,
+        "signal_file": "trading/paper/signal_2026-11-30.json",
+        "fills": [
+          {
+            "symbol": "KALYANKJIL",
+            "qty": 3,
+            "entry_price": 665.16,
+            "buy_charges": 2.37
+          },
+          {
+            "symbol": "LAURUSLABS",
+            "qty": 1,
+            "entry_price": 2602.5,
+            "buy_charges": 3.09
+          },
+          {
+            "symbol": "PAYTM",
+            "qty": 1,
+            "entry_price": 1816.71,
+            "buy_charges": 2.16
+          },
+          {
+            "symbol": "COFORGE",
+            "qty": 1,
+            "entry_price": 2072.17,
+            "buy_charges": 2.46
+          },
+          {
+            "symbol": "LENSKART",
+            "qty": 5,
+            "entry_price": 739.49,
+            "buy_charges": 4.39
+          }
+        ],
+        "equity_close_2026_12_01": 12472.86
       }
-    ]
+    ],
+    "last_valuation": {
+      "date": "2026-12-01",
+      "equity": 12472.86,
+      "cash": 301.21,
+      "market_value": 12171.65
+    }
   }
 }
