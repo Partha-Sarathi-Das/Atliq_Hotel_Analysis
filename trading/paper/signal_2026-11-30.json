@@ -1,0 +1,107 @@
+{
+  "universe": "midcap150",
+  "signal_date": "2026-11-30",
+  "action_date": "2026-12-01",
+  "last_candle": "2026-12-01",
+  "market_filter_on": true,
+  "nifty_close": 26150.6,
+  "nifty_sma200": 24005.2,
+  "eligible": 49,
+  "sell": [],
+  "keep": [],
+  "top_ranked": [
+    {
+      "symbol": "KALYANKJIL",
+      "six_month_return_pct": 87.0,
+      "close": 660.65
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "six_month_return_pct": 86.3,
+      "close": 2573.7
+    },
+    {
+      "symbol": "PAYTM",
+      "six_month_return_pct": 63.0,
+      "close": 1838.7
+    },
+    {
+      "symbol": "COFORGE",
+      "six_month_return_pct": 51.6,
+      "close": 2099.9
+    },
+    {
+      "symbol": "LENSKART",
+      "six_month_return_pct": 40.9,
+      "close": 734.15
+    },
+    {
+      "symbol": "RADICO",
+      "six_month_return_pct": 40.1,
+      "close": 4808.6
+    },
+    {
+      "symbol": "PRESTIGE",
+      "six_month_return_pct": 35.3,
+      "close": 1891.9
+    },
+    {
+      "symbol": "INDHOTEL",
+      "six_month_return_pct": 34.5,
+      "close": 894.3
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "six_month_return_pct": 31.8,
+      "close": 2331.6
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "six_month_return_pct": 31.1,
+      "close": 377.6
+    }
+  ],
+  "buy": [
+    {
+      "symbol": "KALYANKJIL",
+      "qty": 3,
+      "price_basis": "action-day open",
+      "entry_price": 665.16,
+      "value": 1995.49,
+      "buy_charges": 2.37
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "qty": 1,
+      "price_basis": "action-day open",
+      "entry_price": 2602.5,
+      "value": 2602.5,
+      "buy_charges": 3.09
+    },
+    {
+      "symbol": "PAYTM",
+      "qty": 1,
+      "price_basis": "action-day open",
+      "entry_price": 1816.71,
+      "value": 1816.71,
+      "buy_charges": 2.16
+    },
+    {
+      "symbol": "COFORGE",
+      "qty": 1,
+      "price_basis": "action-day open",
+      "entry_price": 2072.17,
+      "value": 2072.17,
+      "buy_charges": 2.46
+    },
+    {
+      "symbol": "LENSKART",
+      "qty": 5,
+      "price_basis": "action-day open",
+      "entry_price": 739.49,
+      "value": 3697.44,
+      "buy_charges": 4.39
+    }
+  ],
+  "cash_after": 301.21
+}

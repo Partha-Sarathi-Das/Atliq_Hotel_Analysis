@@ -139,6 +139,16 @@
         "nifty_close": 23053.1,
         "nifty_sma200": 24041.2,
         "action": "No buys. Hold cash."
+      },
+      {
+        "signal_date": "2026-11-30",
+        "action_date": "2026-12-01",
+        "market_filter_on": true,
+        "nifty_close": 26150.6,
+        "nifty_sma200": 24005.2,
+        "action": "Filter on. Buy 5 at the 1 Dec open: KALYANKJIL x3, LAURUSLABS x1, PAYTM x1, COFORGE x1, LENSKART x5. Cash after about Rs 301.21.",
+        "fills_recorded": false,
+        "signal_file": "trading/paper/signal_2026-11-30.json"
       }
     ]
   }
